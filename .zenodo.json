@@ -1,0 +1,20 @@
+{
+  "title": "RoboVis",
+  "upload_type": "software",
+  "description": "<p>RoboVis is a visual analytics tool for public human-robot interaction. It shows a field recording as a 3D scene with a linked timeline and overlays six visualization concepts on awareness, proxemics, and adaptation.</p><p>This record contains the source code of the tool, its documentation, and two synthetic demo scenes. The concepts are described in the paper \"RoboVis: Visualization Concepts for Analyzing Public Human-Robot Interaction\" (CHI 2027).</p>",
+  "creators": [
+    { "name": "Jansen, Pascal", "affiliation": "Institute of Media Informatics, Ulm University", "orcid": "0000-0002-9335-5462" },
+    { "name": "Reiber, Richard", "affiliation": "Institute of Media Informatics, Ulm University", "orcid": "0009-0003-0336-9727" },
+    { "name": "Häusele, Alexander", "affiliation": "Institute of Media Informatics, Ulm University", "orcid": "0000-0001-7005-1485" },
+    { "name": "Miller, Linda", "affiliation": "Institute of Psychology and Education, Dept. Human Factors, Ulm University", "orcid": "0000-0002-5884-5618" },
+    { "name": "Kraus, Johannes", "affiliation": "Institute of Psychology, Johannes Gutenberg University Mainz", "orcid": "0000-0001-7015-8477" },
+    { "name": "Rukzio, Enrico", "affiliation": "Institute of Media Informatics, Ulm University", "orcid": "0000-0002-4213-2226" },
+    { "name": "Colley, Mark", "affiliation": "UCL Interaction Centre, London", "orcid": "0000-0001-5207-5029" }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "keywords": ["situated visualization", "3D reconstruction", "human-robot interaction", "public spaces", "visual analytics", "uncertainty visualization"],
+  "related_identifiers": [
+    { "identifier": "10.1145/3856830.3876673", "relation": "isSupplementTo", "resource_type": "publication-conferencepaper" }
+  ]
+}
