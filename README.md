@@ -6,6 +6,7 @@
 
 [![Paper](https://img.shields.io/badge/Paper-10.1145%2F3856830.3876673-0b57d0)](https://doi.org/10.1145/3856830.3876673)
 [![CHI 2027](https://img.shields.io/badge/CHI-2027-8a1c5a)](https://chi2027.acm.org)
+[![Code archive](https://img.shields.io/badge/Code_archive-10.5281%2Fzenodo.25659817-4b5563)](https://doi.org/10.5281/zenodo.25659817)
 [![Live demo](https://img.shields.io/badge/Live-demo-0f8a8a)](https://pascal-jansen.github.io/RoboVis/)
 [![CI](https://github.com/Pascal-Jansen/RoboVis/actions/workflows/ci.yml/badge.svg)](https://github.com/Pascal-Jansen/RoboVis/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-3c3c43)](LICENSE)
@@ -125,6 +126,8 @@ The two scenes are synthetic. [`scripts/make-demo.mjs`](scripts/make-demo.mjs) g
   url       = {https://doi.org/10.1145/3856830.3876673}
 }
 ```
+
+Each release of the code is archived on Zenodo under [10.5281/zenodo.25659817](https://doi.org/10.5281/zenodo.25659817). This DOI always leads to the latest version.
 
 ## License
 

@@ -6,6 +6,10 @@ version: 1.0.0
 date-released: 2026-12-26
 license: MIT
 repository-code: https://github.com/Pascal-Jansen/RoboVis
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25659817
+    description: Zenodo archive of all versions
 authors:
   - { family-names: Jansen, given-names: Pascal, orcid: "https://orcid.org/0000-0002-9335-5462" }
   - { family-names: Reiber, given-names: Richard, orcid: "https://orcid.org/0009-0003-0336-9727" }
