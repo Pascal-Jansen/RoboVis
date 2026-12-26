@@ -1,0 +1,11 @@
+{
+  "footprint_radius_m": 0.22,
+  "robots": {
+    "generic": {
+      "sensors": [
+        {"id":"front","type":"scanner2d","height_m":0.7,"fov_deg":270,"yaw_deg":0,"range_m":8},
+        {"id":"rear","type":"scanner2d","height_m":0.7,"fov_deg":270,"yaw_deg":180,"range_m":8}
+      ]
+    }
+  }
+}

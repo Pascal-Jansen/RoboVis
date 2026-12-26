@@ -1,0 +1,56 @@
+{
+  "name": "robovis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A visual analytics tool that reconstructs recordings of public human-robot interaction in 3D and overlays six visualization concepts.",
+  "license": "MIT",
+  "homepage": "https://github.com/Pascal-Jansen/RoboVis",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pascal-Jansen/RoboVis.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Pascal-Jansen/RoboVis/issues"
+  },
+  "keywords": [
+    "human-robot interaction",
+    "visual analytics",
+    "situated visualization",
+    "3D reconstruction",
+    "proxemics",
+    "three.js"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "validate": "node scripts/validate-scenes.mjs",
+    "derive": "node scripts/derive-annotations.mjs",
+    "import:csv": "node scripts/csv-to-people.mjs",
+    "make:demo": "node scripts/make-demo.mjs",
+    "make:robot": "node scripts/make-robot.mjs"
+  },
+  "dependencies": {
+    "dockview-react": "8.2.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.169.0",
+    "zustand": "5.0.15"
+  },
+  "devDependencies": {
+    "@types/node": "26.4.0",
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "@types/three": "0.169.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

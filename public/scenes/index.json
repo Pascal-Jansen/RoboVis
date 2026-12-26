@@ -1,0 +1,36 @@
+[
+  {
+    "id": "demo-hall",
+    "label": "Demo 1: robot in a hall",
+    "note": "Synthetic. A person evades, a group watches, a child touches the robot.",
+    "camera": "cam1",
+    "robot": "generic",
+    "view": {"position":[9.5,10,7],"target":[17,-1,0.6]},
+    "people": "demo-hall/people.json",
+    "route": "demo-hall/route.json",
+    "events": "demo-hall/events.json",
+    "cams": {
+      "cam1": "demo-hall/cam1.mp4",
+      "cam2": "demo-hall/cam2.mp4",
+      "cam3": "demo-hall/cam3.mp4",
+      "cam4": "demo-hall/cam4.mp4"
+    }
+  },
+  {
+    "id": "demo-blocked",
+    "label": "Demo 2: blocked robot",
+    "note": "Synthetic. A person blocks the robot, the robot stops and turns away.",
+    "camera": "cam3",
+    "robot": "generic",
+    "view": {"position":[15.5,-6.5,4.6],"target":[23,0.5,0.6]},
+    "people": "demo-blocked/people.json",
+    "route": "demo-blocked/route.json",
+    "events": "demo-blocked/events.json",
+    "cams": {
+      "cam1": "demo-blocked/cam1.mp4",
+      "cam2": "demo-blocked/cam2.mp4",
+      "cam3": "demo-blocked/cam3.mp4",
+      "cam4": "demo-blocked/cam4.mp4"
+    }
+  }
+]

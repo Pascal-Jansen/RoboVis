@@ -1,0 +1,10 @@
+{
+  "length": 40,
+  "width": 12,
+  "ceiling": 4,
+  "reference_lines": [
+    {"id":"center","label":"Center line","axis":"y","at":0},
+    {"id":"cross-1","label":"Cross line 1","axis":"x","at":13},
+    {"id":"cross-2","label":"Cross line 2","axis":"x","at":27}
+  ]
+}

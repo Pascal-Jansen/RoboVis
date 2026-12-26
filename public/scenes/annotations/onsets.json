@@ -1,0 +1,21 @@
+{
+  "scenes": {
+    "demo-hall": {
+      "only": true,
+      "people": [
+        {"person":1,"at":8.2,"kind":"evade"},
+        {"person":4,"at":12.4,"kind":"turn"},
+        {"person":5,"at":13.1,"kind":"look"},
+        {"person":8,"at":24.9,"kind":"turn"}
+      ]
+    },
+    "demo-blocked": {
+      "only": true,
+      "people": [
+        {"person":2,"at":8.9,"kind":"look"},
+        {"person":3,"at":11.6,"kind":"evade"},
+        {"person":1,"at":17.2,"kind":"evade"}
+      ]
+    }
+  }
+}

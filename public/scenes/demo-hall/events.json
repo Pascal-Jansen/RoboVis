@@ -1,0 +1,20 @@
+[
+  {"id":"demo-hall-3","category":"gaze","subtype":"at","track":1,"start":5.4,"end":10.4,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-4","category":"passing","subtype":"left","track":2,"start":6.24,"end":6.24,"note":"2.4 m","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-6","category":"passing","subtype":"left","track":3,"start":6.44,"end":6.44,"note":"3.2 m","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-5","category":"gaze","subtype":"at","track":2,"start":8,"end":9.6,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-1","category":"proxemics","subtype":"social","track":1,"start":9.36,"end":12.52,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-2","category":"passing","subtype":"left","track":1,"start":10.96,"end":10.96,"note":"2.0 m","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-8","category":"gaze","subtype":"at","track":4,"start":12,"end":22.5,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-7","category":"proxemics","subtype":"social","track":4,"start":12.08,"end":20.84,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-10","category":"gaze","subtype":"at","track":5,"start":13,"end":22,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-9","category":"proxemics","subtype":"social","track":5,"start":13.76,"end":21.8,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-11","category":"proxemics","subtype":"social","track":6,"start":14.8,"end":23.44,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-12","category":"gaze","subtype":"at","track":6,"start":15.4,"end":16.8,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-18","category":"gaze","subtype":"at","track":8,"start":16.6,"end":31,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-15","category":"gaze","subtype":"at","track":7,"start":17,"end":31,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-13","category":"proxemics","subtype":"social","track":7,"start":20.24,"end":32.64,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-16","category":"proxemics","subtype":"social","track":8,"start":20.68,"end":32.08,"note":"","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-14","category":"passing","subtype":"left","track":7,"start":23.76,"end":23.76,"note":"1.7 m","state":"accepted","cameras":["cam1"]},
+  {"id":"demo-hall-17","category":"passing","subtype":"right","track":8,"start":29.24,"end":29.24,"note":"1.2 m","state":"accepted","cameras":["cam1"]}
+]

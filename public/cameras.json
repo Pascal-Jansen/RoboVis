@@ -1,0 +1,50 @@
+{
+  "cam1": {
+    "x": 4,
+    "y": 5.4,
+    "height_m": 2.6,
+    "height_sigma_m": 0.02,
+    "yaw_deg": 112,
+    "pitch_deg": 9,
+    "roll_deg": 0,
+    "focal_px": 1000,
+    "lens": "pinhole",
+    "rms_m": 0.1
+  },
+  "cam2": {
+    "x": 36,
+    "y": 5.4,
+    "height_m": 2.6,
+    "height_sigma_m": 0.02,
+    "yaw_deg": -112,
+    "pitch_deg": 9,
+    "roll_deg": 0,
+    "focal_px": 1000,
+    "lens": "pinhole",
+    "rms_m": 0.1
+  },
+  "cam3": {
+    "x": 36,
+    "y": -5.4,
+    "height_m": 2.6,
+    "height_sigma_m": 0.02,
+    "yaw_deg": -68,
+    "pitch_deg": 9,
+    "roll_deg": 0,
+    "focal_px": 1000,
+    "lens": "pinhole",
+    "rms_m": 0.1
+  },
+  "cam4": {
+    "x": 4,
+    "y": -5.4,
+    "height_m": 2.6,
+    "height_sigma_m": 0.02,
+    "yaw_deg": 68,
+    "pitch_deg": 9,
+    "roll_deg": 0,
+    "focal_px": 1000,
+    "lens": "pinhole",
+    "rms_m": 0.1
+  }
+}

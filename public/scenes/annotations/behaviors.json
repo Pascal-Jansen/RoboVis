@@ -1,0 +1,29 @@
+{
+  "intervals": [
+    {"scene_id":"demo-hall","person_id":1,"event_type":"observing","t_start":5.4,"t_end":10.4,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":2,"event_type":"noticing","t_start":8,"t_end":9.6,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":4,"event_type":"stopping_to_watch","t_start":12,"t_end":22.5,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":5,"event_type":"stopping_to_watch","t_start":13,"t_end":16,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":5,"event_type":"stopping_to_watch","t_start":18.2,"t_end":22,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":5,"event_type":"pointing","t_start":16,"t_end":18.2,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":6,"event_type":"stopping_to_watch","t_start":15.4,"t_end":16.8,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":7,"event_type":"stopping_to_watch","t_start":17,"t_end":25.6,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":7,"event_type":"stopping_to_watch","t_start":29.6,"t_end":31,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":7,"event_type":"taking_pictures","t_start":25.6,"t_end":29.6,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":8,"event_type":"observing","t_start":16.6,"t_end":19.4,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":8,"event_type":"observing","t_start":30.4,"t_end":31,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":8,"event_type":"changing_course","t_start":19.4,"t_end":25.2,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":8,"event_type":"stopping_to_watch","t_start":25.2,"t_end":30.4,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":8,"event_type":"touching","t_start":26,"t_end":29,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-hall","person_id":10,"event_type":"distracted","subtype":"smartphone","t_start":0,"t_end":28,"confidence":1,"source":"coded"},
+    {"scene_id":"demo-hall","person_id":3,"event_type":"distracted","subtype":"headphones","t_start":0,"t_end":28,"confidence":1,"source":"coded"},
+    {"scene_id":"demo-blocked","person_id":1,"event_type":"stopping_to_watch","t_start":3.8,"t_end":17,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-blocked","person_id":2,"event_type":"stopping_to_watch","t_start":5,"t_end":10,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-blocked","person_id":2,"event_type":"stopping_to_watch","t_start":13.4,"t_end":17.4,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-blocked","person_id":2,"event_type":"taking_pictures","t_start":10,"t_end":13.4,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-blocked","person_id":3,"event_type":"observing","t_start":10.4,"t_end":14.6,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-blocked","person_id":5,"event_type":"noticing","t_start":13,"t_end":14.4,"confidence":1,"source":"derived"},
+    {"scene_id":"demo-blocked","person_id":1,"event_type":"blocking","t_start":8,"t_end":16.6,"confidence":1,"source":"coded"},
+    {"scene_id":"demo-blocked","person_id":6,"event_type":"distracted","subtype":"talking","t_start":0,"t_end":23,"confidence":1,"source":"coded"}
+  ]
+}

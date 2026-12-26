@@ -1,0 +1,89 @@
+{
+  "default": {
+    "robot": [
+      {"action":"continue","p":0.55},
+      {"action":"slow","p":0.2},
+      {"action":"stop","p":0.1},
+      {"action":"turn_left","p":0.08},
+      {"action":"turn_right","p":0.07}
+    ],
+    "people": {
+      "continue": [
+        {"reaction":"passing","p":0.55},
+        {"reaction":"evading_left","p":0.2},
+        {"reaction":"evading_right","p":0.15},
+        {"reaction":"stopping","p":0.1}
+      ],
+      "slow": [{"reaction":"passing","p":0.6},{"reaction":"stopping","p":0.2},{"reaction":"approaching","p":0.2}],
+      "stop": [
+        {"reaction":"passing","p":0.55},
+        {"reaction":"approaching","p":0.25},
+        {"reaction":"stopping","p":0.2}
+      ],
+      "turn_left": [
+        {"reaction":"passing","p":0.6},
+        {"reaction":"evading_right","p":0.25},
+        {"reaction":"stopping","p":0.15}
+      ],
+      "turn_right": [
+        {"reaction":"passing","p":0.6},
+        {"reaction":"evading_left","p":0.25},
+        {"reaction":"stopping","p":0.15}
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "scene_id": "demo-hall",
+      "person": 8,
+      "robot": [
+        {"action":"continue","p":0.1},
+        {"action":"stop","p":0.55},
+        {"action":"slow","p":0.2},
+        {"action":"turn_left","p":0.15}
+      ],
+      "people": {
+        "continue": [
+          {"reaction":"evading_right","p":0.45},
+          {"reaction":"stopping","p":0.35},
+          {"reaction":"passing","p":0.2}
+        ],
+        "stop": [
+          {"reaction":"approaching","p":0.5},
+          {"reaction":"stopping","p":0.35},
+          {"reaction":"passing","p":0.15}
+        ],
+        "slow": [
+          {"reaction":"stopping","p":0.4},
+          {"reaction":"approaching","p":0.35},
+          {"reaction":"evading_right","p":0.25}
+        ],
+        "turn_left": [{"reaction":"approaching","p":0.4},{"reaction":"stopping","p":0.4},{"reaction":"passing","p":0.2}]
+      }
+    },
+    {
+      "scene_id": "demo-blocked",
+      "person": 1,
+      "robot": [
+        {"action":"stop","p":0.5},
+        {"action":"turn_left","p":0.25},
+        {"action":"turn_right","p":0.1},
+        {"action":"continue","p":0.15}
+      ],
+      "people": {
+        "stop": [{"reaction":"blocking","p":0.55},{"reaction":"stopping","p":0.25},{"reaction":"passing","p":0.2}],
+        "turn_left": [
+          {"reaction":"passing","p":0.45},
+          {"reaction":"blocking","p":0.35},
+          {"reaction":"evading_right","p":0.2}
+        ],
+        "turn_right": [{"reaction":"passing","p":0.5},{"reaction":"blocking","p":0.3},{"reaction":"evading_left","p":0.2}],
+        "continue": [
+          {"reaction":"evading_left","p":0.5},
+          {"reaction":"stopping","p":0.3},
+          {"reaction":"blocking","p":0.2}
+        ]
+      }
+    }
+  ]
+}

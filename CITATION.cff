@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the paper below.
+title: RoboVis
+type: software
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: https://github.com/Pascal-Jansen/RoboVis
+authors:
+  - { family-names: Jansen, given-names: Pascal, orcid: "https://orcid.org/0000-0002-9335-5462" }
+  - { family-names: Reiber, given-names: Richard, orcid: "https://orcid.org/0009-0003-0336-9727" }
+  - { family-names: Häusele, given-names: Alexander, orcid: "https://orcid.org/0000-0001-7005-1485" }
+  - { family-names: Miller, given-names: Linda, orcid: "https://orcid.org/0000-0002-5884-5618" }
+  - { family-names: Kraus, given-names: Johannes, orcid: "https://orcid.org/0000-0001-7015-8477" }
+  - { family-names: Rukzio, given-names: Enrico, orcid: "https://orcid.org/0000-0002-4213-2226" }
+  - { family-names: Colley, given-names: Mark, orcid: "https://orcid.org/0000-0001-5207-5029" }
+preferred-citation:
+  type: conference-paper
+  title: "RoboVis: Visualization Concepts for Analyzing Public Human-Robot Interaction"
+  authors:
+    - { family-names: Jansen, given-names: Pascal, orcid: "https://orcid.org/0000-0002-9335-5462" }
+    - { family-names: Reiber, given-names: Richard, orcid: "https://orcid.org/0009-0003-0336-9727" }
+    - { family-names: Häusele, given-names: Alexander, orcid: "https://orcid.org/0000-0001-7005-1485" }
+    - { family-names: Miller, given-names: Linda, orcid: "https://orcid.org/0000-0002-5884-5618" }
+    - { family-names: Kraus, given-names: Johannes, orcid: "https://orcid.org/0000-0001-7015-8477" }
+    - { family-names: Rukzio, given-names: Enrico, orcid: "https://orcid.org/0000-0002-4213-2226" }
+    - { family-names: Colley, given-names: Mark, orcid: "https://orcid.org/0000-0001-5207-5029" }
+  year: 2027
+  doi: 10.1145/3856830.3876673
+  isbn: 979-8-4007-3071-9
+  collection-title: Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27)
+  conference: { name: CHI '27, city: Pittsburgh, region: PA, country: US, date-start: 2027-05-10, date-end: 2027-05-14 }
+  publisher: { name: Association for Computing Machinery, city: New York, region: NY, country: US }

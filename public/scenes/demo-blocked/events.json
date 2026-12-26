@@ -1,0 +1,9 @@
+[
+  {"id":"demo-blocked-2","category":"gaze","subtype":"at","track":1,"start":3.8,"end":17,"note":"","state":"accepted","cameras":["cam3"]},
+  {"id":"demo-blocked-3","category":"gaze","subtype":"at","track":2,"start":5,"end":17.4,"note":"","state":"accepted","cameras":["cam3"]},
+  {"id":"demo-blocked-1","category":"proxemics","subtype":"social","track":1,"start":7.52,"end":20.8,"note":"","state":"accepted","cameras":["cam3"]},
+  {"id":"demo-blocked-6","category":"gaze","subtype":"at","track":3,"start":10.4,"end":14.6,"note":"","state":"accepted","cameras":["cam3"]},
+  {"id":"demo-blocked-4","category":"proxemics","subtype":"social","track":3,"start":12.68,"end":14.28,"note":"","state":"accepted","cameras":["cam3"]},
+  {"id":"demo-blocked-7","category":"gaze","subtype":"at","track":5,"start":13,"end":14.4,"note":"","state":"accepted","cameras":["cam3"]},
+  {"id":"demo-blocked-5","category":"passing","subtype":"left","track":3,"start":13.44,"end":13.44,"note":"3.5 m","state":"accepted","cameras":["cam3"]}
+]
